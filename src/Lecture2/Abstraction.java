@@ -1,5 +1,7 @@
 package Lecture2;
 
+import Lecture3.Car;
+
 public class Abstraction {
     public static void main(String[] args){
         Car myCar = new SportsCar("Ford", "Mustang");
