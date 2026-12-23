@@ -1,15 +1,17 @@
-package Lecture5;
+// package Lecture5;
 
-public class SRP_violated {
-    public static void main(String[] args) {
-        ShoppingCart cart = new ShoppingCart();
-        cart.addProduct(new Product("Laptop", 200000));
-        cart.addProduct(new Product("Mouse", 2000));
-        cart.printInvoice();
-        cart.saveToDatabase();
+// import java.util.ArrayList;
 
-    }
-}
+// public class SRP_violated {
+//     public static void main(String[] args) {
+//         ShoppingCart cart = new ShoppingCart();
+//         cart.addProduct(new Product("Laptop", 200000));
+//         cart.addProduct(new Product("Mouse", 2000));
+//         cart.printInvoice();
+//         cart.saveToDatabase();
+
+//     }
+// }
 
 // //Product class representing any items of any ECommerce
 // class Product {

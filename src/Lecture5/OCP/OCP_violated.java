@@ -2,7 +2,7 @@ package Lecture5;
 
 import java.util.ArrayList;
 
-public class SRP_Followed {
+public class OCP_violated {
     public static void main(String[] args) {
         ShoppingCart cart = new ShoppingCart();
         cart.addProduct(new Product("Laptop", 2000000));
@@ -11,7 +11,8 @@ public class SRP_Followed {
         printer.printInvoice();
         ShoppingCartStorage db = new ShoppingCartStorage(cart);
         db.saveToDatabase();
-
+        db.saveToMongoDB();
+        db.saveToFile();
     }
 }
 
@@ -69,5 +70,11 @@ class ShoppingCartStorage{
     }
     void saveToDatabase(){
         System.out.println("Saving shopping cart to database ...");
+    }
+    void saveToMongoDB(){
+        System.out.println("Saving shopping cart to MongoDB ...");
+    }
+    void saveToFile(){
+        System.out.println("Saving shopping cart to File ...");
     }
 }
