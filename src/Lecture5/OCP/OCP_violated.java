@@ -1,8 +1,7 @@
-package Lecture5;
+package Lecture5.OCP;
 
 import java.util.ArrayList;
-
-public class OCP_violated {
+public class OCP_violated{
     public static void main(String[] args) {
         ShoppingCart cart = new ShoppingCart();
         cart.addProduct(new Product("Laptop", 2000000));
