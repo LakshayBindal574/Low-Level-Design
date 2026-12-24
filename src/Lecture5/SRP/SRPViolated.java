@@ -2,7 +2,7 @@ package Lecture5.SRP;
 
 import java.util.ArrayList;
 
-public class SRP_violated {
+public class SRPViolated {
     public static void main(String[] args) {
         ShoppingCart cart = new ShoppingCart();
         cart.addProduct(new Product("Laptop", 200000));
