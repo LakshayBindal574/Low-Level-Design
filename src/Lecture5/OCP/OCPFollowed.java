@@ -58,7 +58,7 @@ class ShoppingCartInvoicePrinter{
     public ShoppingCartInvoicePrinter(ShoppingCart cart) {
         this.cart = cart;
     }
-    
+
     void printInvoice(){
         System.out.println("Shoping Cart Invoice: ");
         for(Product p : cart.getProducts()){

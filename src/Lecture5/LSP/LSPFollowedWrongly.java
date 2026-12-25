@@ -1,4 +1,4 @@
-package Lecture5.LSP
+package Lecture5.LSP;
 import java.util.ArrayList;
 import java.util.List;
 
